@@ -1,0 +1,6 @@
+name: ExperienceUnlocks
+version: 1.0.0
+main: com.jules.experienceunlocks.ExperienceUnlocks
+api-version: '1.21'
+author: Jules
+description: Unlock commands by gaining experience levels.

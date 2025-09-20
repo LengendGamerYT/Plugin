@@ -1,0 +1,21 @@
+# ExperienceUnlocks Configuration
+#
+# This file allows you to define which commands are unlocked at what experience level.
+#
+# The format is:
+# 'base_command': level
+#
+# The plugin will check if the command a player types *starts with* one of the
+# base commands listed here. For example, if you list 'locate', a player who
+# reaches the required level will be able to use '/locate', '/locate biome ...',
+# '/locate structure ...', etc.
+
+unlocks:
+  # Example: Allow all commands starting with 'locate' at level 10
+  locate: 10
+
+  # Example: Allow the '/fly' command at level 30
+  fly: 30
+
+  # Example: Allow the '/say' command at level 5
+  say: 5
